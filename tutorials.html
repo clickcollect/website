@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tutorials · Click.Collect</title>
+<meta name="description" content="Step-by-step video tutorials for every Click.Collect role, in English and Arabic: project manager, planning engineer, site engineer, foreman, EHS officer, storekeeper and client.">
+<meta name="theme-color" content="#0f1e33">
+<link rel="icon" href="favicon.png">
+<link rel="canonical" href="https://clickcollectapp.com/tutorials.html">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/space-grotesk@5.1.0/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.1.0/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.1.0/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic@5.1.0/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic@5.1.0/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic@5.1.0/700.css">
+<style>
+:root{--navy:#0f1e33;--or:#f97316;--or2:#ea580c;--ink:#0f1e33;--mute:#5b6678;--line:#e3e7ee;--bg:#f4f6f9}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+html[lang=ar] body{font-family:"IBM Plex Sans Arabic",Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.2;margin:0}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{font-family:"IBM Plex Sans Arabic",sans-serif;line-height:1.35}
+a{color:inherit}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(15,30,51,.96);color:#fff;padding-top:env(safe-area-inset-top)}
+.bar{display:flex;align-items:center;gap:14px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 19px "Space Grotesk",sans-serif;white-space:nowrap}
+.cc{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:var(--or);color:var(--navy);font:700 15px "Space Grotesk",sans-serif;direction:ltr}
+.hdr{display:flex;gap:10px;align-items:center;margin-inline-start:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:12px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font-family:inherit;white-space:nowrap}
+.btn.p{background:var(--or);color:var(--navy)}
+.lang{min-height:40px;padding:0 14px;border-radius:10px;background:transparent;border:1.5px solid rgba(255,255,255,.28);color:#fff;font:600 15px "IBM Plex Sans Arabic",Inter,sans-serif;cursor:pointer}
+@media (max-width:480px){.brand{font-size:17px}.btn.p{padding:0 12px;font-size:14px}.hdr{gap:8px}}
+@media (max-width:360px){.brand span:last-child{display:none}}
+.intro{background:var(--navy);color:#fff;padding:44px 0 34px}
+.intro h1{font-size:clamp(30px,4.6vw,48px)}
+.intro p{color:#c9d4e3;margin:12px 0 0;max-width:40em;font-size:18px}
+.picker{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.role{display:flex;align-items:center;gap:10px;padding:10px 16px;border-radius:14px;border:1.5px solid rgba(255,255,255,.22);background:rgba(255,255,255,.04);color:#fff;font:600 15px inherit;font-family:inherit;cursor:pointer}
+.role svg{width:20px;height:20px;flex:0 0 20px;color:#fdba74}
+.role[aria-pressed=true]{background:var(--or);border-color:var(--or);color:var(--navy)}
+.role[aria-pressed=true] svg{color:var(--navy)}
+.langsw{display:inline-flex;margin-top:18px;border-radius:12px;border:1.5px solid rgba(255,255,255,.22);overflow:hidden}
+.langsw button{background:transparent;color:#c9d4e3;border:0;padding:9px 18px;font:600 15px "IBM Plex Sans Arabic",Inter,sans-serif;cursor:pointer}
+.langsw button[aria-pressed=true]{background:#fff;color:var(--navy)}
+.player{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:start;padding:40px 0 70px}
+.vbox{position:sticky;top:88px}
+video{width:340px;max-width:100%;height:auto;aspect-ratio:9/16;border-radius:26px;border:6px solid #0b1626;background:#0b1626;box-shadow:0 24px 60px rgba(15,30,51,.3);display:block}
+.meta{color:var(--mute);font-size:14px;margin-top:12px;text-align:center}
+.steps h2{font-size:28px}
+.steps .sub{color:var(--mute);margin:6px 0 20px}
+ol{list-style:none;padding:0;margin:0;display:grid;gap:10px;counter-reset:s}
+ol li{counter-increment:s}
+ol button{width:100%;display:flex;gap:14px;align-items:center;text-align:start;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;font:inherit;color:inherit;cursor:pointer;transition:border-color .2s,box-shadow .2s}
+ol button::before{content:counter(s);flex:0 0 38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#eef1f5;color:var(--navy);font:700 17px "Space Grotesk",sans-serif;transition:background .2s,color .2s}
+ol button .t{flex:1;font-weight:600}
+ol button .tm{color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums;direction:ltr}
+ol button.on{border-color:var(--or);box-shadow:0 8px 24px rgba(249,115,22,.16)}
+ol button.on::before{background:var(--or)}
+ol button.done::before{background:var(--navy);color:#fff}
+.tip{margin-top:22px;padding:16px 18px;border-radius:14px;background:#fff1e6;color:#7c2d12;font-size:15px}
+.tip a{font-weight:600}
+@media (max-width:820px){video{width:min(300px,78vw)}.player{grid-template-columns:1fr;justify-items:center;gap:26px;padding-top:28px}.vbox{position:static}.steps{width:100%}}
+footer{padding:36px 0 calc(36px + env(safe-area-inset-bottom));color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 26px;justify-content:space-between}
+footer a{text-decoration:none;font-weight:600;color:var(--ink)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="./"><span class="cc">C.C</span><span>Click.Collect</span></a>
+    <div class="hdr">
+      <button class="lang" id="lang" type="button">عربي</button>
+      <a class="btn p" href="https://app.clickcollectapp.com" data-ar="افتح التطبيق">Open the app</a>
+    </div>
+  </div>
+</header>
+<main>
+<section class="intro">
+  <div class="wrap">
+    <h1 data-ar="تعلّم Click.Collect حسب دورك">Learn Click.Collect for your role</h1>
+    <p data-ar="اختر دورك وشاهد جولة قصيرة داخل التطبيق الحقيقي، خطوة بخطوة. الخطوات نفسها بالإنجليزية والعربية.">Choose your role and watch a short walkthrough of the real app, step by step. The same steps in English and Arabic.</p>
+    <div class="picker" id="picker" role="group" aria-label="Role"></div>
+    <div class="langsw" role="group" aria-label="Video language"><button type="button" data-l="en">English</button><button type="button" data-l="ar">العربية</button></div>
+  </div>
+</section>
+<div class="wrap player">
+  <div class="vbox">
+    <video id="v" controls playsinline preload="metadata" width="720" height="1280"></video>
+    <div class="meta" id="meta"></div>
+  </div>
+  <div class="steps">
+    <h2 id="rt"></h2>
+    <p class="sub" id="rs"></p>
+    <ol id="list"></ol>
+    <p class="tip"><span data-ar="جرّب الخطوات بنفسك في المشروع التجريبي، دون حساب:">Try the steps yourself in the demo project, no account needed:</span> <a href="https://app.clickcollectapp.com" data-ar="افتح التطبيق ← افتح المشروع التجريبي">open the app → Open the demo</a></p>
+  </div>
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="brand" href="./" style="color:var(--ink)"><span class="cc">C.C</span><span>Click.Collect</span></a>
+    <span><a href="./" data-ar="الرئيسية">Home</a> · <a href="privacy.html" data-ar="سياسة الخصوصية">Privacy policy</a> · <a href="mailto:clicktoimprove@gmail.com" data-ar="تواصل معنا">Contact</a></span>
+    <span data-ar="© 2026 Click.Collect · جميع الحقوق محفوظة لمؤسسي تطبيق Click.Collect.">© 2026 Click.Collect · All rights reserved to the founders of Click.Collect.</span>
+  </div>
+</footer>
+<script>
+var DATA = {"pm": {"steps": [{"en": "Check today's alerts and to-dos on Home", "ar": "راجع تنبيهات ومهام اليوم في الرئيسية"}, {"en": "Approve a storekeeper's release request from the bell", "ar": "وافق على طلب تحويل من أمين المخزن عبر الجرس"}, {"en": "Review a site log and approve it", "ar": "راجع سجلاً يومياً من الموقع واعتمده"}, {"en": "See progress against the P6 plan and filter delays", "ar": "تابع الإنجاز مقابل خطة P6 وصفِّ المتأخر"}, {"en": "Export the weekly report to Excel", "ar": "صدّر التقرير الأسبوعي إلى Excel"}, {"en": "Approve a new team member", "ar": "اعتمد عضواً جديداً في الفريق"}, {"en": "Preview exactly what the client sees", "ar": "عاين ما يراه العميل بالضبط"}], "en": {"duration": 46.92, "chapters": [2.6, 8.07, 16.56, 21.79, 29.09, 33.44, 38.41]}, "ar": {"duration": 46.46, "chapters": [2.6, 8.07, 16.7, 21.93, 29.23, 33.25, 37.95]}}, "planning": {"steps": [{"en": "Check the 21-day look-ahead on Home", "ar": "راجع خطة الـ 21 يوماً القادمة في الرئيسية"}, {"en": "Review a site log and approve it", "ar": "راجع سجلاً يومياً من الموقع واعتمده"}, {"en": "Follow open obstructions and who is responsible", "ar": "تابع العوائق المفتوحة والمسؤول عنها"}, {"en": "See progress against the P6 plan and filter delays", "ar": "تابع الإنجاز مقابل خطة P6 وصفِّ المتأخر"}, {"en": "Copy the schedule update for P6", "ar": "انسخ تحديث الجدول الزمني لبرنامج P6"}, {"en": "Export the weekly report to Excel", "ar": "صدّر التقرير الأسبوعي إلى Excel"}, {"en": "Confirm your week at the weekly cutoff", "ar": "أكّد سجلات أسبوعك في الإقفال الأسبوعي"}], "en": {"duration": 42.1, "chapters": [2.6, 8.07, 13.03, 17.02, 24.32, 28.23, 32.58]}, "ar": {"duration": 41.5, "chapters": [2.6, 8.07, 13.03, 17.02, 24.32, 28.23, 32.25]}}, "site": {"steps": [{"en": "Check what is due today on Home", "ar": "راجع المطلوب اليوم في الرئيسية"}, {"en": "Log today's progress: activity, quantity and crew", "ar": "سجّل إنجاز اليوم: النشاط والكمية والعمالة"}, {"en": "Save today's crew attendance", "ar": "احفظ حضور العمالة لليوم"}, {"en": "Report an obstruction and name who resolves it", "ar": "أبلغ عن عائق وحدد المسؤول عن حله"}, {"en": "Report a safety observation to EHS", "ar": "أبلغ إدارة السلامة عن ملاحظة"}, {"en": "Confirm your week at the weekly cutoff", "ar": "أكّد سجلات أسبوعك في الإقفال الأسبوعي"}, {"en": "Send kudos to a colleague", "ar": "أرسل شكراً لأحد الزملاء"}], "en": {"duration": 62.54, "chapters": [2.6, 8.07, 19.04, 26.62, 36.16, 46.25, 53.57]}, "ar": {"duration": 62.82, "chapters": [2.6, 8.07, 19.18, 26.76, 36.65, 46.6, 53.92]}}, "foreman": {"steps": [{"en": "Check what is due today on Home", "ar": "راجع المطلوب اليوم في الرئيسية"}, {"en": "Save today's crew attendance", "ar": "احفظ حضور العمالة لليوم"}, {"en": "Log today's progress: activity, quantity and crew", "ar": "سجّل إنجاز اليوم: النشاط والكمية والعمالة"}, {"en": "Report a near miss to EHS", "ar": "أبلغ إدارة السلامة عن حادث وشيك"}, {"en": "Confirm your week at the weekly cutoff", "ar": "أكّد سجلات أسبوعك في الإقفال الأسبوعي"}, {"en": "Send kudos to a colleague", "ar": "أرسل شكراً لأحد الزملاء"}], "en": {"duration": 53.93, "chapters": [2.6, 8.07, 15.38, 27.62, 37.64, 44.96]}, "ar": {"duration": 53.93, "chapters": [2.6, 8.07, 15.38, 27.76, 37.71, 45.03]}}, "ehs": {"steps": [{"en": "Check what is due today on Home", "ar": "راجع المطلوب اليوم في الرئيسية"}, {"en": "Read the safety KPIs and the safety pyramid", "ar": "اطّلع على مؤشرات السلامة وهرم السلامة"}, {"en": "Log an observation and assign it to resolve", "ar": "سجّل ملاحظة وأسندها لمن يعالجها"}, {"en": "Move a case forward to its next step", "ar": "انقل حالة إلى خطوتها التالية"}, {"en": "See safety on the project dashboard", "ar": "تابع السلامة في لوحة المشروع"}, {"en": "Confirm your week at the weekly cutoff", "ar": "أكّد سجلات أسبوعك في الإقفال الأسبوعي"}], "en": {"duration": 41.57, "chapters": [2.6, 8.07, 13.65, 23.75, 28.06, 32.05]}, "ar": {"duration": 41.43, "chapters": [2.6, 8.07, 13.65, 23.61, 27.92, 31.91]}}, "store": {"steps": [{"en": "Check what is due today on Home", "ar": "راجع المطلوب اليوم في الرئيسية"}, {"en": "Check stock levels and low-stock alerts", "ar": "راجع أرصدة المخزون وتنبيهات الانخفاض"}, {"en": "Receive a delivery with its delivery note", "ar": "استلم توريداً مع إذن التسليم"}, {"en": "Issue material to a person and an activity", "ar": "اصرف مواد لشخص ونشاط محدد"}, {"en": "Request a release to another project", "ar": "اطلب تحويل مواد إلى مشروع آخر"}, {"en": "Confirm your week at the weekly cutoff", "ar": "أكّد سجلات أسبوعك في الإقفال الأسبوعي"}], "en": {"duration": 43.28, "chapters": [2.6, 8.07, 13.52, 20.12, 26.14, 33.76]}, "ar": {"duration": 43.14, "chapters": [2.6, 8.07, 13.52, 20.12, 26.14, 33.62]}}, "client": {"steps": [{"en": "See overall progress against the plan", "ar": "تابع الإنجاز العام مقابل الخطة"}, {"en": "Filter the activities behind plan", "ar": "صفِّ الأنشطة المتأخرة عن الخطة"}, {"en": "See today's crew and the safety summary", "ar": "اطّلع على عمالة اليوم وملخص السلامة"}, {"en": "Ask the project manager a question", "ar": "اسأل مدير المشروع سؤالاً"}], "en": {"duration": 22.46, "chapters": [2.6, 5.93, 9.25, 15.45]}, "ar": {"duration": 22.32, "chapters": [2.6, 5.93, 9.25, 15.45]}}};
+var ROLES = [
+  ['pm', 'Project manager', 'مدير المشروع', '<path d="M3 20h18M5 16l4-5 4 3 6-8"/>'],
+  ['planning', 'Planning engineer', 'مهندس التخطيط', '<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/>'],
+  ['site', 'Site engineer', 'مهندس الموقع', '<path d="M2 20h20M5 20V9l7-5 7 5v11"/><path d="M10 20v-6h4v6"/>'],
+  ['foreman', 'Foreman', 'مراقب العمال', '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>'],
+  ['ehs', 'EHS officer', 'مسؤول السلامة', '<path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/>'],
+  ['store', 'Storekeeper', 'أمين المخزن', '<path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/>'],
+  ['client', 'Client', 'العميل', '<circle cx="12" cy="12" r="3"/><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/>']
+];
+var state = {role: 'pm', vlang: 'en', ui: 'en'};
+var v = document.getElementById('v'), list = document.getElementById('list');
+function fmt(s) { s = Math.max(0, Math.round(s)); return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); }
+function roleName(r) { var x = ROLES.filter(function (q) { return q[0] === r; })[0]; return state.ui === 'ar' ? x[2] : x[1]; }
+function drawPicker() {
+  var p = document.getElementById('picker'); p.innerHTML = '';
+  ROLES.forEach(function (r) {
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'role'; b.setAttribute('aria-pressed', r[0] === state.role);
+    b.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' + r[3] + '</svg><span></span>';
+    b.lastChild.textContent = state.ui === 'ar' ? r[2] : r[1];
+    b.onclick = function () { state.role = r[0]; load(true); };
+    p.appendChild(b);
+  });
+  document.querySelectorAll('.langsw button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.l === state.vlang); });
+}
+function load(play) {
+  var d = DATA[state.role], c = d[state.vlang], key = state.role + '-' + state.vlang;
+  drawPicker();
+  v.poster = 'tutorials/' + key + '.jpg'; v.src = 'tutorials/' + key + '.mp4'; v.load();
+  if (play) { var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); }
+  var ar = state.vlang === 'ar';
+  list.dir = ar ? 'rtl' : 'ltr';
+  document.getElementById('rt').textContent = roleName(state.role);
+  document.getElementById('rs').textContent = state.ui === 'ar' ? (d.steps.length + ' خطوات · ' + fmt(c.duration) + ' دقيقة · اضغط أي خطوة للانتقال إليها') : (d.steps.length + ' steps · ' + fmt(c.duration) + ' min · tap a step to jump to it');
+  document.getElementById('meta').textContent = (ar ? 'الفيديو بالعربية' : 'Video in English');
+  list.innerHTML = '';
+  d.steps.forEach(function (s, i) {
+    var li = document.createElement('li'), b = document.createElement('button'); b.type = 'button';
+    b.innerHTML = '<span class="t"></span><span class="tm"></span>';
+    b.firstChild.textContent = s[state.vlang]; b.lastChild.textContent = fmt(c.chapters[i]);
+    b.onclick = function () { v.currentTime = c.chapters[i] + 0.05; var pr = v.play(); if (pr && pr.catch) pr.catch(function () {}); };
+    li.appendChild(b); list.appendChild(li);
+  });
+  try { history.replaceState(null, '', '?role=' + state.role + '&lang=' + state.vlang); } catch (x) {}
+}
+v.addEventListener('timeupdate', function () {
+  var c = DATA[state.role][state.vlang].chapters, t = v.currentTime, cur = -1;
+  for (var i = 0; i < c.length; i++) if (t >= c[i] - 0.05) cur = i;
+  list.querySelectorAll('button').forEach(function (b, i) { b.classList.toggle('on', i === cur); b.classList.toggle('done', i < cur); });
+});
+document.querySelectorAll('.langsw button').forEach(function (b) { b.onclick = function () { state.vlang = b.dataset.l; load(true); }; });
+var els = document.querySelectorAll('[data-ar]');
+els.forEach(function (e) { e.setAttribute('data-en', e.textContent); });
+function setUI(l) {
+  state.ui = l; var ar = l === 'ar';
+  document.documentElement.lang = ar ? 'ar' : 'en'; document.documentElement.dir = ar ? 'rtl' : 'ltr';
+  els.forEach(function (e) { e.textContent = e.getAttribute(ar ? 'data-ar' : 'data-en'); });
+  document.getElementById('lang').textContent = ar ? 'EN' : 'عربي';
+  document.title = ar ? 'الدروس التعليمية · Click.Collect' : 'Tutorials · Click.Collect';
+  try { localStorage.setItem('cc-site-lang', l); } catch (x) {}
+}
+document.getElementById('lang').onclick = function () { var l = state.ui === 'ar' ? 'en' : 'ar'; setUI(l); state.vlang = l; load(false); };
+var q = new URLSearchParams(location.search), saved = null;
+try { saved = localStorage.getItem('cc-site-lang'); } catch (x) {}
+if (!saved && (navigator.language || '').slice(0, 2) === 'ar') saved = 'ar';
+setUI(saved === 'ar' ? 'ar' : 'en');
+state.vlang = q.get('lang') === 'ar' || q.get('lang') === 'en' ? q.get('lang') : state.ui;
+if (DATA[q.get('role')]) state.role = q.get('role');
+load(false);
+</script>
+</body>
+</html>
